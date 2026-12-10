@@ -53,7 +53,7 @@ export default function Intro({onComplete}){
         </p>
       </div>
 
-      <div className="slide-page absolute inset-0 z-20 bg-gray-300" />
+      <div className="slide-page absolute inset-0 z-20 bg-red-400" />
     </section>
   );
 
