@@ -45,7 +45,7 @@ export default function Intro({onComplete}){
     if (!showIntro) return null;
 
   return (
-    <section ref={containerRef} className="fixed inset-0 w-full h-screen overflow-hidden">
+    <section ref={containerRef} className="z-99 fixed inset-0 w-full h-screen overflow-hidden">
     {/* <section ref={containerRef} className="relative z-99 w-full h-screen overflow-hidden"> */}
       <div className="initial-page relative z-10 w-full h-full bg-white flex items-center justify-center">
         <p className="intro-text text-5xl font-bold tracking-tighter text-stone-400">
