@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      <section className="relative w-full h-fit bg-purple-400">
+      <section className="relative w-full h-fit bg-purple-600">
         <Hero/>
         <Parallax/>
       </section>
